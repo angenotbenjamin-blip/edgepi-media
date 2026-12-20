@@ -1,0 +1,13 @@
+Dans un atelier, personne ne note ce qu'il prend. Les mains sont pleines, le cahier est loin.
+
+DiStock, c'est un petit boîtier Raspberry Pi avec un micro et un gros bouton :
+→ tu appuies, tu dis « sortie 3 cartons de vis »
+→ le stock se met à jour, il te répond à voix haute
+→ la liste de commande est prête
+→ rien ne part sur internet
+
+Tu le montes toi-même.
+
+Commente VOIX et je t'envoie le guide en message.
+
+#raspberrypi #atelier #garage #gestiondestock #iaembarquee #diy #tech #edgepi
