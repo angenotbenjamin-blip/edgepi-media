@@ -1,0 +1,13 @@
+Descendre au portail pour trouver une boîte vide… ou oublier un colis trois jours.
+
+ColisGarde, c'est un petit capteur laser collé dans ta boîte aux lettres, sur pile :
+→ il voit s'il y a quelque chose dedans
+→ il fait la différence entre une lettre et un colis
+→ il te dit quand la boîte a été vidée
+→ une base Raspberry Pi à la maison, pas de cloud
+
+Tu le montes toi-même.
+
+Commente COLIS et je t'envoie le guide en message.
+
+#colis #boiteauxlettres #raspberrypi #maisonconnectee #domotique #diy #tech #edgepi
