@@ -1,0 +1,13 @@
+Lancer 6 heures d'impression, partir… et retrouver un nid de spaghettis au retour.
+
+ImpriGarde, c'est un petit boîtier Raspberry Pi avec une caméra tournée vers ton plateau :
+→ alerte avec photo si l'impression se fige
+→ alerte si ça part en vrille d'un coup
+→ l'accéléré de l'impression à la fin
+→ marche avec n'importe quelle imprimante, pause auto avec Klipper
+
+Tu le montes toi-même.
+
+Commente PRINT et je t'envoie le guide en message.
+
+#impression3d #3dprinting #raspberrypi #maker #diy #klipper #tech #edgepi
