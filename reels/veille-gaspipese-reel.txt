@@ -1,0 +1,15 @@
+En cuisine, tout part dans le même bac. Et le soir, impossible de dire ce qui a été jeté, ni pourquoi.
+
+GaspiPèse, c'est ta poubelle posée sur une balance connectée :
+→ un bouton par type de déchet : stock périmé, préparation, non servi, retours assiettes
+→ les os et les épluchures sont comptés à part
+→ le soir, les grammes gaspillés par couvert et l'étape où ça coince
+→ pas de caméra en cuisine
+
+Le gramme par couvert, c'est aussi l'unité du label national anti-gaspillage pour les restaurants.
+
+Tu l'installes toi-même. Le boîtier est en préparation, les chiffres à l'écran sont des exemples.
+
+Commente GASPI et je t'envoie le guide en message.
+
+#restaurant #restaurateur #antigaspi #gaspillagealimentaire #cuisine #raspberrypi #tech #edgepi
