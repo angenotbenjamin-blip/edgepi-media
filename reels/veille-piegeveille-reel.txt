@@ -1,0 +1,15 @@
+Une souris dans la réserve, ça ne prévient pas. Un piège, maintenant, si.
+
+PiègeVeille, ce sont quatre pièges à souris mécaniques reliés à un petit boîtier :
+→ un piège se ferme : notification, avec l'endroit
+→ un piège oublié : rappel
+→ tu notes ce que tu as trouvé en un geste, le registre se remplit tout seul
+→ ni poison, ni glu, ni caméra
+
+Il ne remplace ni le ménage, ni ton plan de lutte contre les nuisibles, ni un pro en cas d'infestation. Il t'évite juste de faire le tour pour rien.
+
+Tu l'installes toi-même. Le boîtier est en préparation, les écrans montrés sont des exemples.
+
+Commente SOURIS et je t'envoie le guide en message.
+
+#restaurant #restaurateur #boulangerie #hygiene #haccp #raspberrypi #tech #edgepi
