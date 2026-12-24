@@ -1,0 +1,14 @@
+Le linge oublié dans la machine, on l'a tous fait. Surtout un jour de fête.
+
+LingeFini, c'est un petit boîtier et deux capteurs aimantés, un pour le lave-linge, un pour le sèche-linge :
+→ la machine a fini : notification
+→ le linge attend encore une heure après : rappel
+→ ça marche avec une machine ancienne, sans toucher à la prise
+
+Ce n'est pas un détecteur de feu ni de fuite : ne laisse pas tourner un sèche-linge en ton absence.
+
+Tu l'installes toi-même. Le boîtier est en préparation, les écrans montrés sont des exemples.
+
+Tag la personne qui oublie toujours le linge, et commente LINGE : je t'envoie le guide en message.
+
+#maison #buanderie #lessive #astucemaison #maisonconnectee #raspberrypi #tech #edgepi
