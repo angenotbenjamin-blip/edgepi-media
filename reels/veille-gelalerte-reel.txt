@@ -1,0 +1,14 @@
+Le congélateur est plein après les fêtes, et toi tu pars quelques jours. S'il s'arrête, tu le découvres au retour.
+
+GelAlerte, c'est un petit boîtier et deux sondes :
+→ le congélateur remonte trop longtemps : notification
+→ le courant ou internet coupe : le boîtier ne répond plus, et l'abonnement te prévient
+→ la maison devient trop froide : alerte avant le gel
+
+En attendant, trois réflexes si le courant saute : garde la porte fermée, ne recongèle jamais un produit décongelé, et en cas de doute, jette.
+
+Tu l'installes toi-même. Le boîtier est en préparation, les écrans montrés sont des exemples.
+
+Envoie ça à quelqu'un qui part en laissant un congélateur plein, et commente CONGEL : je t'envoie le guide en message.
+
+#maison #congelateur #coupuredecourant #residencesecondaire #astucemaison #maisonconnectee #raspberrypi #edgepi
