@@ -1,0 +1,17 @@
+Mésange bleue ou charbonnière ? Verdier ou pinson ? Ils passent à la mangeoire, et on ne les voit presque jamais.
+
+OiseauVue, c'est un petit boîtier posé à l'intérieur, derrière la vitre, face à la mangeoire que tu as déjà :
+→ un oiseau se pose : il le prend en photo
+→ il propose un nom, à vérifier sur la photo
+→ il tient le carnet des visites
+→ plus personne depuis une journée : la mangeoire est peut-être vide
+
+Pas de vidéo, et les photos restent sur le boîtier.
+
+À noter : le comptage national des oiseaux des jardins, organisé par la LPO et le Muséum, a lieu les 30 et 31 janvier 2027. Une heure, un carnet, et tu comptes ce que tu vois. Pas besoin de boîtier pour participer.
+
+Tu l'installes toi-même. Le boîtier est en préparation, les écrans montrés sont des exemples.
+
+Envoie ça à quelqu'un qui nourrit les oiseaux, et commente OISEAU : je t'envoie le guide en message.
+
+#oiseaux #oiseauxdujardin #mangeoire #jardin #nature #maisonconnectee #raspberrypi #edgepi
