@@ -1,0 +1,15 @@
+Les soldes d'hiver démarrent le mercredi 6 janvier dans la plupart des départements, et durent cinq semaines cette année. À quelle heure ta boutique est-elle vraiment pleine ?
+
+CompteurSalle, c'est un boîtier qui compte les clients présents, en direct. Voilà comment il marche :
+→ où : au plafond, à l'intérieur, à la verticale de la porte. Une prise et le Wi-Fi
+→ ce qu'il voit : les têtes, d'en haut. Une ligne virtuelle à la porte : un passage vers l'intérieur ajoute 1, un passage vers l'extérieur enlève 1
+→ ce qu'il garde : des chiffres, relevés chaque minute. L'image est analysée dans le boîtier, puis effacée
+→ ce que tu reçois : une notification quand la salle est presque pleine (seuil réglable), et tes heures de pointe pour caler le planning
+
+Ça marche aussi pour un restaurant, une salle de sport ou un salon. Côté règles, on informe les clients avec une affiche à l'entrée.
+
+Tu l'installes toi-même. Le boîtier est en préparation, les écrans montrés sont des exemples.
+
+Envoie ça à quelqu'un qui tient une boutique, et commente SALLE : je t'envoie le guide en message.
+
+#commerce #boutique #commercant #soldes #restaurant #retail #raspberrypi #edgepi
