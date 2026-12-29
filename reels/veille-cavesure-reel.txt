@@ -1,0 +1,15 @@
+Les bouteilles du réveillon, elles attendent où ? Le Comité Champagne conseille de les garder entre 10 et 15 °C, avec 60 à 80 % d'humidité. Encore faut-il savoir ce qu'il se passe derrière la porte de la cave.
+
+CaveSûre, c'est un petit boîtier qui surveille ta cave ou ton armoire à vin. Voilà comment il marche :
+→ où : le capteur se pose au milieu de la cave, à mi-hauteur, loin de la porte. Un câble de 2 m le relie au boîtier, qui reste à côté, près d'une prise et du Wi-Fi
+→ ce qu'il mesure : la température et l'humidité de l'air, toutes les 10 minutes
+→ ce qu'il en fait : il alerte si la cave dépasse 16 °C ou passe sous 8 °C pendant 2 heures, ou si l'air reste trop sec ou trop humide pendant 12 heures. Les seuils sont réglables, les mesures sont gardées dans le boîtier
+→ ce que tu reçois : une notification sur ton téléphone avec la valeur mesurée, et une courbe à consulter quand tu veux
+
+Tu l'installes toi-même. Le boîtier est en préparation, les écrans montrés sont des exemples.
+
+Envoie ça à la personne qui garde les bonnes bouteilles, et commente CAVE : je t'envoie le guide en message.
+
+L'abus d'alcool est dangereux pour la santé, à consommer avec modération.
+
+#caveavin #reveillon #maisonconnectee #domotique #raspberrypi #edgepi
