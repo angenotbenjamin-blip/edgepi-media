@@ -1,0 +1,17 @@
+Le 31, la salle se remplit, on monte un peu le son, puis encore un peu. À quel moment c'est trop ?
+
+Dans les lieux qui diffusent de la musique amplifiée, la limite est de 102 dB(A) en moyenne sur 15 minutes. À l'oreille, impossible de savoir où on en est.
+
+SonoMètre, c'est un boîtier qui suit le volume de ton bar ou de ta salle. Voilà comment il marche :
+→ où : le micro se fixe dans la salle, toujours au même endroit. L'afficheur se place près de la personne qui règle le son. Une prise et le Wi-Fi
+→ ce qu'il mesure : le niveau sonore, en continu, avec une moyenne sur 1 minute et une autre sur 15 minutes
+→ ce qu'il en fait : si la moyenne sur 15 minutes dépasse 100 dB(A), il alerte. Le seuil est réglable. Il ne garde que des chiffres, jamais la musique ni les conversations
+→ ce que tu reçois : un message sur ton téléphone, et la courbe de la soirée à revoir le lendemain
+
+À savoir : c'est un outil de suivi. Il ne remplace ni le limiteur, ni l'enregistreur, ni l'étude d'impact quand ton lieu y est soumis. Et respecter 102 dB(A) dans la salle ne règle pas la question des voisins.
+
+Tu l'installes toi-même. Le boîtier est en préparation, les écrans montrés sont des exemples.
+
+Tu connais quelqu'un qui tient un bar ? Envoie-lui ça avant demain soir, et commente SONO : je t'envoie le guide en message.
+
+#bar #restaurant #reveillon #dj #cafe #patron #raspberrypi #edgepi
