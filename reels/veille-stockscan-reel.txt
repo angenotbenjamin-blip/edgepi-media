@@ -1,0 +1,17 @@
+31 décembre. Toi, tu fêtes le réveillon ou tu comptes des cartons dans la réserve ?
+
+Beaucoup de commerces et d'ateliers clôturent leurs comptes aujourd'hui, et il faut compter le stock. Le plus pénible, c'est de découvrir que rien ne correspond, parce que toute l'année on a pris des pièces sans le noter.
+
+StockScan, c'est un poste de scan pour ta réserve ou ton atelier. Voilà comment il marche :
+→ où : l'écran se fixe au mur, à côté du stock. Le lecteur de codes-barres se branche dessus. Une prise et le Wi-Fi
+→ ce qu'il lit : le code-barres de l'article. Tu prends une pièce, tu scannes, le stock baisse de un. À la livraison, tu scannes le code « entrée » puis l'article, et il ajoute le lot
+→ ce qu'il en fait : chaque article a un minimum, réglable. Dès qu'il est atteint, l'article passe dans la liste de commande
+→ ce que tu reçois : un message quand la liste est prête, avec les quantités à l'écran
+
+À savoir : ça marche si toute l'équipe scanne, alors commence par une petite zone. Et ça ne remplace pas le comptage de fin d'année : ça t'aide à arriver au 31 avec un stock suivi.
+
+Tu l'installes toi-même. Le boîtier est en préparation, les écrans montrés sont des exemples.
+
+Envoie ça à quelqu'un qui compte encore ses cartons ce soir, et commente SCAN : je t'envoie le guide en message.
+
+#inventaire #stock #atelier #garage #commerce #artisan #raspberrypi #edgepi
