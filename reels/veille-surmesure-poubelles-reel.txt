@@ -1,0 +1,19 @@
+Ta résolution 2027 : ne plus courir derrière le camion poubelle en chaussons.
+
+Ce boîtier n'est pas au catalogue : c'est un exemple de ce que tu peux nous demander sur mesure. Voilà comment il marcherait :
+→ où : un petit capteur au mur, face à l'endroit où tu ranges le bac. Le boîtier, lui, sur une prise à l'intérieur
+→ ce qu'il mesure : la distance devant lui, donc si le bac est là ou pas. Pas de caméra
+→ ce qu'il en fait : la veille de la collecte, à l'heure que tu choisis, il vérifie. Bac encore là ? Il te prévient. Bac déjà sorti ? Il se tait
+→ ce que tu reçois : un message sur ton téléphone
+
+Sa limite : il sait que le bac a bougé, pas qu'il a été vidé. Ce genre de détail, on te le dit avant le devis.
+
+Et ton idée à toi ? Réponds à trois questions : surveiller quoi, à quel endroit, prévenir qui. On étudie, tu reçois un devis pour le kit et l'abonnement, à petit prix, et tu décides. Si ce n'est pas faisable, on te le dit.
+
+On ne fait ni caméra sur la rue, ni reconnaissance de visages, ni médical, ni alarme de sécurité.
+
+EDGE·PI démarre : les premiers boîtiers sont en préparation, les écrans montrés sont des exemples.
+
+Maison, commerce ou atelier : commente SURMESURE avec ton idée, je t'envoie le guide en message. Et bonne année !
+
+#surmesure #bonneannee #resolutions2027 #poubelle #organisation #maisonconnectee #impression3d #edgepi
