@@ -1,0 +1,17 @@
+Lundi, l'atelier redémarre après les fêtes. La pompe repart, le ventilateur aussi. Ils font un drôle de bruit, ou c'est toi ?
+
+Un roulement qui s'abîme se met souvent à vibrer plus fort avant que ça se voie. Encore faut-il le mesurer.
+
+VibroSense, c'est un boîtier qui suit les vibrations d'un moteur, d'une pompe ou d'un ventilateur. Voilà comment il marche :
+→ où : le capteur se fixe sur la machine à l'arrêt, au plus près du roulement, toujours au même endroit. Un câble le relie au boîtier, posé à côté, près d'une prise
+→ ce qu'il mesure : la force des vibrations, pendant une seconde, toutes les minutes
+→ ce qu'il en fait : pendant la première heure de marche, il apprend ce qui est normal pour ta machine. Ensuite il compare. Deux fois plus de vibrations pendant 30 minutes : il alerte. Quatre fois plus pendant 5 minutes : alerte critique. Les seuils sont réglables
+→ ce que tu reçois : un message sur ton téléphone, avec l'écart par rapport à la normale
+
+À savoir : il te dit que la machine a changé, pas quelle pièce est en cause. Il ne voit pas toutes les pannes et ne remplace ni l'entretien, ni les sécurités de la machine.
+
+Tu l'installes toi-même. Le boîtier est en préparation, les écrans montrés sont des exemples.
+
+Envoie ça à la personne qui s'occupe de la maintenance, et commente MACHINE : je t'envoie le guide en message.
+
+#maintenance #industrie #atelier #pme #usine #raspberrypi #edgepi
